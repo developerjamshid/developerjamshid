@@ -23,7 +23,7 @@
 ---
 
 ### 🌐 My Links
-- 🔗 [Telegram](https://t.me/BotirovAbdulaziz1)
+- 🔗 [Telegram](https://t.me/@jamshid_1715)
 - 💼 [GitHub Projects](https://github.com/abdulazizBotirov2012)
 - 🎮 instagram: **mbl_b2_team**
 
