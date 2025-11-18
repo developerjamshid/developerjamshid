@@ -28,11 +28,11 @@
 - 🎮 instagram: **mbl_b2_team**
 
   ### 🥋 Codewars Profile
-[![Codewars](https://www.codewars.com/users/abdulazizBotirov2012/badges/large)](https://www.codewars.com/users/abdulazizBotirov2012)
+[![Codewars](https://www.codewars.com/users/developerjamshid/badges/large)](https://www.codewars.com/users/developerjamshid)
 
 ---
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=Abdulaziz-Botirov&theme=darkhub)
+![Trophies](https://github-profile-trophy.vercel.app/?username=developerjamshid&theme=darkhub)
 
 
 
@@ -50,7 +50,7 @@
 ### 🏆 GitHub Stats
 ![Jamshid's GitHub stats](https://github-readme-stats.vercel.app/api?username=developerjamshid&show_icons=true&theme=tokyonight)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Abdulaziz-Botirov&layout=compact&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=developerjamshid&layout=compact&theme=tokyonight)
 
 ---
 
